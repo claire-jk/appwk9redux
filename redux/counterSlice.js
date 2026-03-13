@@ -15,5 +15,5 @@ const counterSlice = createSlice({
 });
 // 匯出新的 actions
 export const { increaseOne, decreaseOne } = counterSlice.actions;
-export const selectCounter = (state: any) => state.counter.counterValue;
+export const selectCounter = (state) => state.counter.counterValue;
 export default counterSlice.reducer;

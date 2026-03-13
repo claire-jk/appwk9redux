@@ -1,11 +1,10 @@
-import React from 'react';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { useDispatch, useSelector } from 'react-redux';
 import { decreaseOne, increaseOne } from '../../redux/counterSlice';
 
 export default function HomeScreen() {
   // 從 state.counter 取得數值
-  const counterValue = useSelector((state: any) => state.counter.counterValue);
+  const counterValue = useSelector((state) => state.counter.counterValue);
   const dispatch = useDispatch();
 
   return (
